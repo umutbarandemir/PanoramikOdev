@@ -7,8 +7,6 @@ Pipeline:
   5. Perspektif Dönüşümü (Warping)
   6. Görüntü Birleştirme & Alpha Blending
 
-NOT: cv2.Stitcher veya benzeri hazır panorama fonksiyonları kullanılmamıştır.
-     Tüm adımlar manuel olarak kontrol edilmektedir.
 =======================================================================
 """
 
